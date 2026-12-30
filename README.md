@@ -14,3 +14,7 @@ python dycelfem.py
 The command generates `dycelfem_wound_closure.png`, a toy wound-closure scene
 showing cell boundaries and their finite-element meshes.  The implementation is
 a compact teaching/research baseline informed by [PMC5414907](https://pmc.ncbi.nlm.nih.gov/articles/PMC5414907/), not a calibrated biological model.
+
+## Numerical verification
+
+An audited [review branch](https://github.com/Ape12b/cell_FEM/tree/portfolio-audit-2026-12-31) includes a NumPy planar-cross-product compatibility correction and five data-free tests for mechanics invariants (area, stiffness, contact, division and a one-step simulation). The actual toy entry point was also run to generate a wound-closure figure in a temporary test environment. These tests establish numerical smoke behavior, not biological calibration. Future work: compare against reference single-cell benchmark data, report parameter sensitivity and validate under independent controlled experiments.
